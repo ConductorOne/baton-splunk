@@ -4,7 +4,7 @@
 
 `baton-splunk` is a connector for Splunk built using the [Baton SDK](https://github.com/conductorone/baton-sdk). It communicates with the Splunk API to sync data about applications, users, roles and their capabilities.
 
-Check out [Baton](https://github.com/conductorone/baton) to learn more about the project in general.
+Check out [Baton](https://github.com/conductorone/baton-sdk) to learn more about the project in general.
 
 # Prerequisites
 
@@ -60,7 +60,7 @@ docker run --rm -v $(pwd):/out -e BATON_TOKEN=token BATON_UNSAFE=true public.ecr
 ## source
 
 ```
-go install github.com/conductorone/baton/cmd/baton@main
+git clone --depth 1 https://github.com/ConductorOne/baton-sdk && (cd baton-sdk && go install ./cmd/baton)
 go install github.com/conductorone/baton-splunk/cmd/baton-splunk@main
 
 BATON_TOKEN=token baton-splunk
