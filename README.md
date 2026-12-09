@@ -54,8 +54,7 @@ SPLUNK_ADMIN_PASSWORD=admin_pass BATON_TOKEN=token BATON_UNSAFE=true docker-comp
 
 ### Without Splunk image
 ```
-docker run --rm -v $(pwd):/out -e BATON_TOKEN=token BATON_UNSAFE=true ghcr.io/conductorone/baton-splunk:latest -f "/out/sync.c1z"
-docker run --rm -v $(pwd):/out ghcr.io/conductorone/baton:latest -f "/out/sync.c1z" resources
+docker run --rm -v $(pwd):/out -e BATON_TOKEN=token BATON_UNSAFE=true public.ecr.aws/conductorone/baton-splunk:latest -f "/out/sync.c1z"
 ```
 
 ## source
