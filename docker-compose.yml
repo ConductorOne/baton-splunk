@@ -11,7 +11,7 @@ services:
       - SPLUNK_PASSWORD=$SPLUNK_ADMIN_PASSWORD
 
   connector:
-    image: ghcr.io/conductorone/baton-splunk:latest
+    image: public.ecr.aws/conductorone/baton-splunk:latest
     depends_on:
       splunk:
         condition: service_healthy
